@@ -46,6 +46,7 @@
             NotEmptyValue="Visible" />
         <cc:CollectionVisibilityConverter x:Key="EmptyCollectionVisibilityConverter" />
         <cc:StringFormatConverter x:Key="StringFormatConverter" />
+        <c:MillisecondsToTimeConverter x:Key="MillisecondsToTimeConverter" />
     </UserControl.Resources>
 
     <Grid RequestedTheme="Dark">
@@ -216,7 +217,8 @@
                             VerticalAlignment="Center"
                             IsTabStop="False"
                             PointerExited="TimeSlider_PointerExited"
-                            PointerMoved="TimeSlider_PointerEntered" />
+                            PointerMoved="TimeSlider_PointerEntered"
+                            ThumbToolTipValueConverter="{StaticResource MillisecondsToTimeConverter}" />
                     </ctk:Case>
                 </ctk:SwitchPresenter>
 
